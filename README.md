@@ -21,6 +21,7 @@ Gosto de entender como as coisas funcionam, experimentar tecnologias e transform
 - Java
 - JavaScript
 - SQL
+- C
 
 **Inteligência Artificial e Machine Learning**
 
